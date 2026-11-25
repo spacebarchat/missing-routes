@@ -1,7 +1,7 @@
 {
-  "missing": 787,
+  "missing": 788,
   "spacebar": 266,
-  "discord": 983,
+  "discord": 984,
   "routes": [
     "/api/:id/force-send-prompt",
     "/api/activities",
@@ -532,6 +532,7 @@
     "/api/soundboard-default-sounds",
     "/api/soundboard-sounds/:id",
     "/api/soundboard-sounds/:id/guild/:id",
+    "/api/soundboard-sounds/catalog",
     "/api/sso",
     "/api/sso-token",
     "/api/stage-instances/:id",
