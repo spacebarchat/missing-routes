@@ -1,7 +1,7 @@
 {
-  "missing": 788,
+  "missing": 789,
   "spacebar": 266,
-  "discord": 984,
+  "discord": 985,
   "routes": [
     "/api/:id/force-send-prompt",
     "/api/activities",
@@ -10,6 +10,7 @@
     "/api/activities/applications/:id/activity-instances/:id/join",
     "/api/activities/shelf",
     "/api/activities/statistics/applications/:id",
+    "/api/activities/trace-grant",
     "/api/ads/creatives/:id/preview/delivery-state",
     "/api/ads/creatives/preview/delivery-state",
     "/api/ads/ios-attributions/sign-payload",
