@@ -1,7 +1,7 @@
 {
-  "missing": 789,
+  "missing": 790,
   "spacebar": 266,
-  "discord": 985,
+  "discord": 986,
   "routes": [
     "/api/:id/force-send-prompt",
     "/api/activities",
@@ -197,6 +197,7 @@
     "/api/conjure/projects/:id/remix-ticket",
     "/api/conjure/projects/:id/unpublish",
     "/api/conjure/projects/:id/ws-ticket",
+    "/api/conjure/users/@me/projects",
     "/api/conjuring/projects/:id/ack/:id",
     "/api/connections/:id/callback/session-handoff",
     "/api/connections/:id/link-dispatch-auth-callback",
