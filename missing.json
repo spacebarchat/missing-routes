@@ -1,7 +1,7 @@
 {
-  "missing": 790,
+  "missing": 791,
   "spacebar": 266,
-  "discord": 986,
+  "discord": 987,
   "routes": [
     "/api/:id/force-send-prompt",
     "/api/activities",
@@ -247,6 +247,7 @@
     "/api/game-organization-invites/:id/characters",
     "/api/game-organization-invites/:id/join",
     "/api/game-organizations",
+    "/api/game-organizations/%3Aid",
     "/api/game-organizations/:id/:id/invites",
     "/api/game-organizations/invitable/@me",
     "/api/game-organizations/linkable/@me/:id",
